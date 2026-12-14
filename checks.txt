@@ -1,0 +1,24 @@
+python.exe -B flags.py
+All target pairs and both parities: m = 3..54 OK
+Even vector closures including b = 51 OK
+Pell windows for 49, 1681, 57121 OK
+Joint counts [(21, 306), (24, 471), (28, 771), (50, 4757), (100, 39801)]
+
+python.exe -B crosscheck.py
+185 good-prime Frobenius tests passed
+orders: [3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 26, 28]
+21 [23, 29, 31, 37, 41]
+22 [13, 17, 19, 23, 29, 31, 37, 41]
+23 [29, 31, 37, 41]
+24 [13, 17, 19, 23, 29, 31, 37, 41]
+25 []
+26 [17, 19, 23]
+27 []
+28 [17, 19, 23]
+
+lean.exe FlagArithmetic.lean
+'DyadicFlags.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyadicFlags.neighbors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyadicFlags.pellDivisible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyadicFlags.dimensionExclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+
