@@ -1,0 +1,12 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+
+lean FlagArithmetic.lean
+'DyadicFlags.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyadicFlags.neighbors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyadicFlags.pellDivisible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyadicFlags.dimensionExclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+lean PeriodDeterminants.lean
+'PeriodDeterminants.ordersSevenAndNine' does not depend on any axioms
+'PeriodDeterminants.jointClassSevenAndNine' does not depend on any axioms
+'PeriodDeterminants.selectedPositiveBranch' depends on axioms: [propext, Classical.choice, Quot.sound]

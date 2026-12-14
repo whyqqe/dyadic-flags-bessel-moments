@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "Please cite the paper and accompanying code."
+title: "Dyadic flags and algebraic relations between Bessel moments"
+type: manuscript
+authors:
+  - family-names: Wang
+    given-names: Hanyong
